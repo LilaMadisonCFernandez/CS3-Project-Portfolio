@@ -23,9 +23,11 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|Person  |A general person in school. |Holds shared details (Name, Age, Gender) so other classes don't repeat them. |
-|  |  |  |
-|  |  |  |
+|Person  |A general person in school who takes part in the classroom attendance process. |Avoids repeating shared details (Name, Age, Gender) across Class_Monitor, Subject_Teacher, and Class_Adviser.|
+|Attendance_Record |A digital record of a student's attendance (Student_Name, Date, Time, Subject, Type of Infraction).|Replaces manual paper logs with structured, organized records that can be updated and checked easily.|
+|Class_Monitor  |The student assigned to track and report attendance infractions for the class.|Handles initial attendance logging (Attendance_Check()) and records when the class has no absences or infractions (Perfect_Attendance()).  |
+|Subject_Teacher  |The teacher handling a specific class period who checks attendance during their subject. |Lets the period teacher review logged attendance (Display_Attendance()) and assign a monitor (Assign_Monitor()) when needed.|
+|Class_Adviser  |The teacher in charge of the entire section who oversees attendance and student monitors. |Ensures the adviser can check attendance records for accuracy (View_Attendance()) and manage who acts as monitor (Assign_Monitor()). |
 
 #### B. Explain Your Relationships
 
