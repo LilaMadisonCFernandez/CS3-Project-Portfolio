@@ -23,7 +23,7 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|Person  |  |  |
+|Person  |A general person in school. |Holds shared details (Name, Age, Gender) so other classes don't repeat them. |
 |  |  |  |
 |  |  |  |
 
