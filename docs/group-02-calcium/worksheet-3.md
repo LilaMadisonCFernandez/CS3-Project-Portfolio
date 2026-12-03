@@ -23,7 +23,7 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
+|Person  |  |  |
 |  |  |  |
 |  |  |  |
 
