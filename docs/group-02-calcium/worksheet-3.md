@@ -33,7 +33,8 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-Inheritance (Person → Class_Monitor, Subject_Teacher, Class_Adviser)  |The three classes inherit the basic attributes (Name, Age, Gender) from the Person superclass.|Association (Class_Monitor → Attendance_Record)  |The Class_Monitor creates and updates attendance records using Attendance_Check() and Perfect_Attendance().
+Inheritance (Person → Class_Monitor, Subject_Teacher, Class_Adviser)  |The three classes inherit the basic attributes (Name, Age, Gender) from the Person superclass. 
+  |Association (Class_Monitor → Attendance_Record)  |The Class_Monitor creates and updates attendance records using Attendance_Check() and Perfect_Attendance().
   |Association (Subject_Teacher and Class_Adviser → Attendance_Record)  |Both classes can access and review attendance records to monitor student attendance.
   |Association (Subject_Teacher and Class_Adviser → Class_Monitor)  |They can assign a student to become the Class_Monitor using Assign_Monitor().
  
