@@ -40,3 +40,4 @@ Your diagram should include:
 #### C. Overall Design Explanation
 
 Explain briefly how your classes work together in your proposed system.
+The proposed classroom attendance system uses Person as a base superclass so Class_Monitor, Subject_Teacher, and Class_Adviser share basic identification attributes (Name, Age, Gender) without duplicating code. During daily classes, the Class_Adviser or Subject_Teacher designates a student monitor using Assign_Monitor(), and the Class_Monitor logs daily attendance into Attendance_Record objects via Attendance_Check() or Perfect_Attendance(). Finally, the Subject_Teacher and Class_Adviser access these stored Attendance_Record entries through Display_Attendance() and View_Attendance() to verify accuracy and monitor section attendance without relying on manual paper logs.
