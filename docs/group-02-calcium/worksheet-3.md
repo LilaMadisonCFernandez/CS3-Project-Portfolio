@@ -15,6 +15,9 @@ Your diagram should include:
 - Appropriate UML notation
 - Multiplicity/cardinality, where appropriate
 
+  <img width="481" height="885" alt="image" src="https://github.com/user-attachments/assets/bb70c3a8-e305-4d57-88fa-89bc85cacfe8" />
+
+
 ---
 
 ### 2. Explain Your Class Diagram
